@@ -93,7 +93,7 @@ print(ch.shape) # 1 + 3 + 9 + 27 = 40
 
 If you use Cartesian-nj in your work, we recommend citing both the cartnn-related paper and the original e3nn references.
 
-```bash
+```bibtex
 @inproceedings{xu2026a,
    title={A Cartesian-3j Framework for Machine Learning Interatomic Potentials},
    author={Zemin Xu and Chenyu Wu and Wenbo Xie and Peijun Hu},
